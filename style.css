@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 40px auto; /* Center the content */
+    padding: 20px;
+    background-color: #ffffff; /* White background */
+    border: 1px solid #ddd; /* Light gray border */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.container img {
+    width: 40%;
+    height: auto;
+    margin-right: 20px;
+}
+
+.container .title {
+    margin-right: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-left: 10px;
+    float: left;
+}
+
+.container .Register-btn {
+    background-color: #4caf50;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    order: 1;
+}
+
+.Register-btn:hover {
+    background-color: #3e8e41;
+}
+.container2{
+    text-align: center;
+    margin-left: 30px;
+}
+.clients-logo {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    margin-right: 2rem;
+    align-items: center;
+}
+
+.icon img {
+    width: 30px;
+    height: 30px;
+    margin-right: 0.5rem;
+}
+.nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-menu li {
+    text-decoration: none;
+    background-color: #fff;
+    justify-content: space-between;
+    margin-right: 2rem;
+}
+
+.auto-button {
+    display: flex;
+    align-items: center;
+}
+
+.login-btn {
+    border: none;
+    color: #34c759; /* Corrected from text-decoration */
+    background-color: transparent;
+    cursor: pointer;
+    padding: 2rem 1.5rem;
+}
+
+.signup-btn {
+    border: 2px solid #34c759;
+    background-color: #34c759;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 0.25rem;
+    padding: 2rem 1.5rem;
+}
+
+#heading {
+    font-size: 24px;
+    margin: 20px 0;
+    text-align: justify;
+}
+
+p {
+    color: #666;
+}
+.container3{
+    text-align: center;
+    margin-left: 30px;
+}
+.container4{
+    text-align: center;
+    margin-left: 30px;
+}
+.container5{
+    text-align: center;
+    margin-left: 30px;
+}
+#heading{
+    text-align: center;
+}
